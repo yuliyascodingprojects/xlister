@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createGarmentoryListing } from "@/lib/garmentory/client";
+import { createGarmentoryListing } from "@/services/garmentory/client";
 
 export async function POST() {
   try {
